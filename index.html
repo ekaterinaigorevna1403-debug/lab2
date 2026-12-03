@@ -4,9 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Idea Attic — Бабушкин чердак</title>
-    <!-- Подключаем стили -->
     <link rel="stylesheet" href="style.css">
-    <!-- Иконки (пока используем эмодзи, но можно подключить FontAwesome позже) -->
 </head>
 <body>
 
@@ -32,109 +30,261 @@
 
     <!-- ОСНОВНОЙ КОНТЕНТ -->
     <main>
-        <!-- Hero-секция -->
+        <!-- HERO СЕКЦИЯ -->
         <section class="hero">
-            <h1>Здесь пылятся идеи,<br>которые ждут своего часа</h1>
-            <p class="handwritten hero-sub">Сдуй пыль. Или забери её себе</p>
-            <p class="hero-text">Кто-то не успел. Кто-то перегорел. А для кого-то эта коробка — начало большого дела. Оставь свою идею или найди ту, с которой захочется уйти домой.</p>
+            <div class="hero-content">
+                <div class="hero-tag typewriter">🔗 МЕСТО ДЛЯ ВТОРОГО ШАНСА</div>
+                <h1>Здесь пылятся идеи,<br>которые ждут своего часа</h1>
+                <p class="handwritten hero-sub">Сдуй пыль. Или забери её себе</p>
+                <p class="hero-text">Кто-то не успел. Кто-то перегорел. А для кого-то эта коробка — начало большого дела. Оставь свою идею или найди ту, с которой захочется уйти домой.</p>
+                
+                <div class="hero-actions">
+                    <a href="#" class="btn-primary">📦 Упаковать идею</a>
+                    <span class="typewriter hero-hint">На чердаке уже 248 коробок</span>
+                </div>
+            </div>
+            
+            <div class="hero-image">
+                <div class="polaroid-frame">
+                    <!-- Сюда можно поставить свою картинку. Пока заглушка -->
+                    <div class="image-placeholder"></div>
+                    <div class="polaroid-caption handwritten">Не хлам, а чё-то «а что, если...»</div>
+                </div>
+            </div>
         </section>
 
-        <!-- Здесь будут карточки -->
-                <!-- Горящие полки (Топ-5) -->
+        <!-- ГОРЯЩИЕ ПОЛКИ -->
         <section class="top-shelves">
             <div class="section-header">
-                <h2 class="handwritten title-hand">Горящие полки</h2>
+                <div class="title-group">
+                    <span class="icon">🔗</span>
+                    <h2 class="handwritten title-hand">Горящие полки</h2>
+                </div>
                 <span class="typewriter view-all">Топ-5 по искрам</span>
             </div>
-            <div class="cards-row">
-                <!-- Карточка 1 -->
-                <div class="box-card mini">
+            
+            <div class="top-cards-row">
+                <!-- Топ Карточка 1 -->
+                <div class="top-card">
                     <div class="box-header">
-                        <span class="category typewriter">СТАРТАПЫ</span>
                         <span class="badge top-badge">В ТОПЕ</span>
                     </div>
                     <h3 class="handwritten">Сад на подоконнике</h3>
                     <div class="box-metrics"><span>🔥 128</span></div>
                 </div>
-                <!-- Карточка 2 -->
-                <div class="box-card mini">
+                <!-- Топ Карточка 2 -->
+                <div class="top-card">
                     <div class="box-header">
-                        <span class="category typewriter">ИГРЫ</span>
                         <span class="badge top-badge">В ТОПЕ</span>
                     </div>
-                    <h3 class="handwritten">Музей тихих жуков</h3>
-                    <div class="box-metrics"><span>🔥 111</span></div>
+                    <h3 class="handwritten">Библиотека вещей</h3>
+                    <div class="box-metrics"><span>🔥 87</span></div>
                 </div>
-                <!-- Карточка 3 (скрыта на маленьких экранах, но есть в коде) -->
-                <div class="box-card mini">
+                <!-- Топ Карточка 3 -->
+                <div class="top-card">
                     <div class="box-header">
-                        <span class="category typewriter">КОД</span>
+                        <span class="badge top-badge">В ТОПЕ</span>
+                    </div>
+                    <h3 class="handwritten">Почтальон на Луне</h3>
+                    <div class="box-metrics"><span>🔥 64</span></div>
+                </div>
+                <!-- Топ Карточка 4 -->
+                <div class="top-card">
+                    <div class="box-header">
                         <span class="badge top-badge">В ТОПЕ</span>
                     </div>
                     <h3 class="handwritten">Письма в будущее</h3>
-                    <div class="box-metrics"><span>🔥 97</span></div>
+                    <div class="box-metrics"><span>🔥 46</span></div>
+                </div>
+                <!-- Топ Карточка 5 -->
+                <div class="top-card">
+                    <div class="box-header">
+                        <span class="badge top-badge">В ТОПЕ</span>
+                    </div>
+                    <h3 class="handwritten">Музей тихих жуков</h3>
+                    <div class="box-metrics"><span>🔥 39</span></div>
                 </div>
             </div>
         </section>
 
-        <!-- Основная сетка -->
+        <!-- ОСНОВНАЯ СЕТКА -->
         <section class="shelves">
             <div class="section-header">
-                <h2>На полках чердака <span class="typewriter count">248 коробок</span></h2>
+                <h2 class="main-title">На полках чердака <span class="typewriter count">248 коробок</span></h2>
                 <a href="#" class="fresh-link typewriter">Свежие коробки — лентой ↗</a>
             </div>
-            
+
+            <!-- Фильтры и поиск -->
+            <div class="filters-bar">
+                <div class="filter-buttons">
+                    <button class="filter-btn active">Все коробки</button>
+                    <button class="filter-btn">Стартапы</button>
+                    <button class="filter-btn">Сценарии</button>
+                    <button class="filter-btn">Игры</button>
+                    <button class="filter-btn">Код</button>
+                    <button class="filter-btn">Искусство</button>
+                </div>
+                <div class="search-box">
+                    <span class="search-icon">🔍</span>
+                    <input type="text" placeholder="Что завалялось на чердаке?" class="typewriter">
+                </div>
+            </div>
+
+            <!-- Сортировка -->
+            <div class="sort-bar typewriter">
+                <span>Перебрать по:</span>
+                <a href="#" class="active">Свежие</a>
+                <a href="#">Популярные</a>
+                <a href="#">Забытые</a>
+            </div>
+
+            <!-- Сетка карточек -->
             <div class="cards-grid">
-                <!-- Большая карточка -->
+                <!-- Карточка 1 -->
                 <div class="box-card">
                     <div class="box-header">
                         <span class="category typewriter">СТРАТЕГИИ</span>
                         <div class="badges">
                             <span class="badge top-badge">В ТОПЕ</span>
-                            <span class="pin-icon" title="Прикрепить к доске">📎</span>
+                            <span class="tape-icon" title="Прикрепить к доске"></span>
                         </div>
                     </div>
-                    
                     <div class="box-title-wrapper">
                         <h3 class="handwritten">Библиотека вещей</h3>
                         <div class="date typewriter">упаковано 24.10.2026</div>
                     </div>
-                    
-                    <p class="box-desc">Дарья не один вечер, приютор на выходные. Зачем покупать, если можно одолжить у соседей?</p>
-                    
+                    <p class="box-desc">Дрель на один вечер, проектор на выходные. Зачем покупать, если можно одолжить у соседей?</p>
                     <div class="box-metrics">
                         <span title="Заглянули на огонек">🕯️ 124</span>
                         <span title="Оставили след">🖐️ 56</span>
                         <span title="Голос за реализацию">🔥 87</span>
                     </div>
                 </div>
-                
-                <!-- Ещё одна карточка -->
+
+                <!-- Карточка 2 -->
                 <div class="box-card">
                     <div class="box-header">
                         <span class="category typewriter">СЦЕНАРИИ</span>
                         <div class="badges">
-                            <span class="pin-icon" title="Прикрепить к доске">📎</span>
+                            <span class="tape-icon" title="Прикрепить к доске"></span>
                         </div>
                     </div>
                     <div class="box-title-wrapper">
                         <h3 class="handwritten">Почтальон на Луне</h3>
-                        <div class="date typewriter">упаковано 02.10.2026</div>
+                        <div class="date typewriter">упаковано 23.10.2026</div>
                     </div>
-                    <p class="box-desc">Последний почтальон развозит письма по заброшенной лунной колонии...</p>
+                    <p class="box-desc">Последний почтальон развозит письма по заброшенной лунной колонии. Одно письмо — ему самому.</p>
                     <div class="box-metrics">
-                        <span>🕯️ 89</span>
-                        <span>🖐️ 41</span>
-                        <span>🔥 64</span>
+                        <span>🕯️ 89</span><span>🖐️ 41</span><span>🔥 64</span>
+                    </div>
+                </div>
+
+                <!-- Карточка 3 -->
+                <div class="box-card">
+                    <div class="box-header">
+                        <span class="category typewriter">ИГРЫ</span>
+                        <div class="badges">
+                            <span class="badge top-badge">В ТОПЕ</span>
+                            <span class="tape-icon"></span>
+                        </div>
+                    </div>
+                    <div class="box-title-wrapper">
+                        <h3 class="handwritten">Сад на подоконнике</h3>
+                        <div class="date typewriter">упаковано 21.10.2026</div>
+                    </div>
+                    <p class="box-desc">Тихая игра о растениях, которые растут, пока вы отдыхаете. Никаких дедлайнов. Даже у кактуса.</p>
+                    <div class="box-metrics">
+                        <span>🕯️ 208</span><span>🖐️ 93</span><span>🔥 128</span>
+                    </div>
+                </div>
+
+                <!-- Карточка 4 -->
+                <div class="box-card">
+                    <div class="box-header">
+                        <span class="category typewriter">КОД</span>
+                        <div class="badges"><span class="tape-icon"></span></div>
+                    </div>
+                    <div class="box-title-wrapper">
+                        <h3 class="handwritten">Письма в будущее</h3>
+                        <div class="date typewriter">упаковано 19.10.2026</div>
+                    </div>
+                    <p class="box-desc">Маленький сервис, который бережно доставит ваше сегодняшнее письмо вам через пять лет.</p>
+                    <div class="box-metrics">
+                        <span>🕯️ 67</span><span>🖐️ 32</span><span>🔥 46</span>
+                    </div>
+                </div>
+
+                <!-- Карточка 5 -->
+                <div class="box-card">
+                    <div class="box-header">
+                        <span class="category typewriter">ИСКУССТВО</span>
+                        <div class="badges"><span class="tape-icon"></span></div>
+                    </div>
+                    <div class="box-title-wrapper">
+                        <h3 class="handwritten">Музей тихих жуков</h3>
+                        <div class="date typewriter">упаковано 17.10.2026</div>
+                    </div>
+                    <p class="box-desc">Архив звуков, которые мы перестали замечать: чайник у бабушки, скрип калитки, первый снег.</p>
+                    <div class="box-metrics">
+                        <span>🕯️ 68</span><span>🖐️ 32</span><span>🔥 39</span>
+                    </div>
+                </div>
+
+                <!-- Карточка 6 -->
+                <div class="box-card">
+                    <div class="box-header">
+                        <span class="category typewriter">СТАРТАПЫ</span>
+                        <div class="badges"><span class="tape-icon"></span></div>
+                    </div>
+                    <div class="box-title-wrapper">
+                        <h3 class="handwritten">Город на ощупь</h3>
+                        <div class="date typewriter">упаковано 14.10.2026</div>
+                    </div>
+                    <p class="box-desc">Прогулки без экрана: бумажные маршруты по дворам, запахам пекарен и чужим воспоминаниям.</p>
+                    <div class="box-metrics">
+                        <span>🕯️ 43</span><span>🖐️ 19</span><span>🔥 24</span>
                     </div>
                 </div>
             </div>
+
+            <!-- Кнопка загрузить еще -->
+            <div class="load-more">
+                <span class="handwritten load-hint">Тут ещё много интересного ↓</span>
+                <button class="typewriter">↓ Заглянуть на следующую полку</button>
+            </div>
         </section>
+
+        <!-- ПОДСКАЗКИ К ЗНАЧКАМ -->
+        <section class="legend">
+            <div class="title-group">
+                <span class="icon">🔗</span>
+                <h2 class="handwritten title-hand">Подсказки к значкам</h2>
+            </div>
+            <div class="legend-grid">
+                <div class="legend-item">
+                    <div class="legend-label">Просмотр</div>
+                    <div class="legend-value">Заглянули на огонек<br><span>🕯️ 124</span></div>
+                </div>
+                <div class="legend-item">
+                    <div class="legend-label">Реакция</div>
+                    <div class="legend-value">Оставили след<br><span>🖐️ 41</span></div>
+                </div>
+                <div class="legend-item">
+                    <div class="legend-label">Голосование</div>
+                    <div class="legend-value">Голос за реализацию<br><span>🔥 128</span></div>
+                </div>
+                <div class="legend-item">
+                    <div class="legend-label">Доска</div>
+                    <div class="legend-value">Прикрепить к доске<br><span>📎</span></div>
+                </div>
+            </div>
+        </section>
+
     </main>
 
     <!-- ПОДВАЛ -->
     <footer class="main-footer">
-        <p class="typewriter">Хорошие идеи не пропадают. Они ждут своих людей.</p>
+        <p class="typewriter">📦 Хорошие идеи не пропадают. Они ждут своих людей.</p>
         <div class="footer-links">
             <a href="#">Свежие коробки ↗</a>
             <a href="#">О чердаке</a>
