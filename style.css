@@ -30,8 +30,8 @@ body {
 
 /* --- ШАПКА --- */
 .main-header {
-    /* Здесь мы указываем ссылку на текстуру дерева */
-    background-image: linear-gradient(rgba(59, 38, 24, 0.8), rgba(59, 38, 24, 0.8)), url('https://images.unsplash.com/photo-1546484396-fb3fc6f95f98?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');
+    /* Используем твою текстуру. Градиент оставляем, чтобы текст читался */
+    background-image: linear-gradient(rgba(59, 38, 24, 0.85), rgba(59, 38, 24, 0.85)), url('icon/Текстура дерева.jpg');
     background-size: cover;
     background-position: center;
     color: #F5E6D3;
@@ -40,7 +40,6 @@ body {
     align-items: center;
     padding: 15px 40px;
     border-bottom: 4px solid #1A100A;
-    /* Удаляем старый background-color, так как теперь у нас картинка */
 }
 
 .logo { display: flex; align-items: center; gap: 10px; }
