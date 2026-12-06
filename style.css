@@ -31,7 +31,7 @@ body {
 /* --- ШАПКА --- */
 .main-header {
     /* Используем твою текстуру. Градиент оставляем, чтобы текст читался */
-    background-image: linear-gradient(rgba(59, 38, 24, 0.85), rgba(59, 38, 24, 2)), url('icon/wood-texture.jpg');
+    background-image: linear-gradient(rgba(59, 38, 24, 2), rgba(59, 38, 24, 2)), url('icon/wood-texture.jpg');
     background-size: cover;
     background-position: center;
     color: #F5E6D3;
