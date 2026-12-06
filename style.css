@@ -30,8 +30,11 @@ body {
 
 /* --- ШАПКА --- */
 .main-header {
-    /* Используем твою текстуру. Градиент оставляем, чтобы текст читался */
-    background-image: linear-gradient(rgba(59, 38, 24, 2), rgba(59, 38, 24, 2)), url('icon/wood-texture.jpg');
+    /* 
+       Здесь мы накладываем цвет #49332A с прозрачностью 75% 
+       поверх текстуры дерева. Из-за прозрачности волокна будут видны!
+    */
+    background-image: linear-gradient(rgba(73, 51, 42, 0.75), rgba(73, 51, 42, 0.75)), url('icon/wood-texture.jpg');
     background-size: cover;
     background-position: center;
     color: #F5E6D3;
@@ -39,7 +42,7 @@ body {
     justify-content: space-between;
     align-items: center;
     padding: 15px 40px;
-    border-bottom: 4px solid #1A100A;
+    border-bottom: 4px solid #2E1C11;
 }
 
 .logo { display: flex; align-items: center; gap: 10px; }
