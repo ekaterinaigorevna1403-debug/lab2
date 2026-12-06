@@ -30,12 +30,14 @@ body {
 
 /* --- ШАПКА --- */
 .main-header {
-    /* Сначала картинка, потом поверх неё твой цвет с прозрачностью 80% */
-    background-image: 
-        linear-gradient(rgba(73, 51, 42, 0.85), rgba(73, 51, 42, 0.85)), 
-        url('icon/wood-texture.jpg');
+    background-color: #5a5a5a;  
+    background-image: url('icon/wood-texture.jpg');
     background-size: cover;
     background-position: center;
+    
+    /* Вот эта магия смешивает их */
+    background-blend-mode: multiply; /* Или попробуй 'multiply', 'soft-light' */
+    
     color: #F5E6D3;
     display: flex;
     justify-content: space-between;
