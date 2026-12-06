@@ -41,7 +41,7 @@ body {
     /* 3. Магия: заставляем картинку смешаться с фоном. 
        'multiply' делает темные участки дерева темнее, а светлые — прозрачнее. 
        'overlay' или 'soft-light' тоже можно попробовать, если multiply не понравится. */
-    background-blend-mode: multiply;
+    background-blend-mode: overlay;
     
     color: #F5E6D3;
     display: flex;
