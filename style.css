@@ -596,3 +596,205 @@ main {
     .profile-top-header { flex-direction: column; align-items: flex-start; gap: 20px; }
     .tabs { overflow-x: auto; white-space: nowrap; }
 }
+
+/* --- СТИЛИ ДЛЯ СТРАНИЦЫ ИДЕИ --- */
+.breadcrumbs { font-size: 11px; color: #8c7666; margin: 30px 0 20px; }
+.breadcrumbs a { color: #8c7666; text-decoration: none; }
+.breadcrumbs a:hover { color: var(--accent-warm); }
+
+.idea-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 30px;
+}
+
+.status-badge {
+    border: 1px solid #6B8E23;
+    color: #6B8E23;
+    padding: 6px 15px;
+    border-radius: 20px;
+    font-size: 11px;
+    letter-spacing: 1px;
+}
+
+.idea-layout {
+    display: grid;
+    grid-template-columns: 1fr 350px;
+    gap: 50px;
+    margin-bottom: 80px;
+}
+
+/* Левая колонка */
+.idea-photo-wrapper {
+    background: #fff;
+    padding: 15px 15px 25px 15px;
+    box-shadow: 2px 4px 15px rgba(0,0,0,0.08);
+    transform: rotate(-1deg);
+    margin-bottom: 30px;
+}
+
+.idea-photo {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    display: block;
+}
+
+.idea-photo-caption {
+    text-align: right;
+    font-size: 20px;
+    color: #555;
+    margin-top: 10px;
+}
+
+.idea-text p {
+    font-size: 15px;
+    color: #5d4d44;
+    line-height: 1.7;
+    margin-bottom: 15px;
+}
+
+/* Записка от автора */
+.author-note {
+    background-color: var(--white-paper);
+    border: 1px solid var(--border-color);
+    padding: 30px;
+    border-radius: 4px;
+    margin: 40px 0;
+    position: relative;
+}
+.author-note::before {
+    content: ''; position: absolute; top: -10px; left: 50%; transform: translateX(-50%);
+    width: 100px; height: 25px; background-color: rgba(200, 190, 170, 0.8);
+}
+
+/* Вещи из коробки */
+.attachments-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin-bottom: 50px;
+}
+.attachment-item:last-child { grid-column: 1 / -1; } /* Последний элемент на всю ширину */
+
+.attachment-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--white-paper);
+    border: 1px solid var(--border-color);
+    padding: 15px 20px;
+    border-radius: 6px;
+}
+.attachment-info { display: flex; align-items: center; gap: 15px; }
+.attachment-icon { font-size: 24px; }
+.attachment-name { font-size: 14px; font-weight: 500; }
+.attachment-download { cursor: pointer; opacity: 0.5; }
+.attachment-download:hover { opacity: 1; }
+
+/* Доска стикеров */
+.stickers-section { margin-top: 50px; }
+.stickers-header { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 25px; }
+
+.sticker-board {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: 20px;
+}
+
+.sticker {
+    padding: 20px;
+    border-radius: 2px;
+    box-shadow: 2px 4px 10px rgba(0,0,0,0.08);
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    min-height: 200px;
+}
+
+.sticker-yellow { background-color: #FDF3C7; transform: rotate(-2deg); }
+.sticker-pink { background-color: #F5D6ED; transform: rotate(1.5deg); }
+.sticker-mint { background-color: #D1F0E8; transform: rotate(-1deg); }
+
+.sticker-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 15px; }
+.sticker-avatar { width: 25px; height: 25px; border-radius: 50%; display: flex; justify-content: center; align-items: center; font-size: 10px; font-weight: bold; }
+
+.sticker p { flex-grow: 1; }
+.sticker-author { font-family: var(--font-hand); font-size: 18px; color: var(--accent-warm); margin-top: 15px; text-align: right; }
+
+.empty-sticker textarea {
+    width: 100%;
+    background: transparent;
+    border: none;
+    outline: none;
+    resize: none;
+    font-family: var(--font-hand);
+    font-size: 20px;
+    color: var(--text-main);
+    flex-grow: 1;
+}
+.empty-sticker textarea::placeholder { color: #8c7666; }
+
+/* Правая колонка (Сайдбар) */
+.sidebar-meta {
+    background-color: var(--bg-color);
+    border-top: 1px solid var(--border-color);
+    border-bottom: 1px solid var(--border-color);
+    padding: 25px 0;
+    margin-bottom: 30px;
+}
+.meta-row { margin-bottom: 10px; }
+
+/* Блок действий */
+.action-box {
+    background-color: #E8EFE3; /* Светло-зеленоватый фон */
+    border: 1px solid #C2D1B9;
+    border-radius: 12px;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+}
+.action-header { display: flex; align-items: center; gap: 10px; margin-bottom: 15px; }
+
+/* Кнопки */
+.btn-warm {
+    background-color: #F2B84B; color: #3E2723; text-decoration: none;
+    padding: 12px 20px; border-radius: 6px; font-size: 14px; font-weight: 600;
+    display: inline-flex; align-items: center; gap: 10px; border: none; cursor: pointer;
+    transition: background 0.2s;
+}
+.btn-warm:hover { background-color: #E0A536; }
+
+.btn-light {
+    background-color: #DCE5D7; color: #3E2723; text-decoration: none;
+    padding: 12px 20px; border-radius: 6px; font-size: 14px; font-weight: 600;
+    display: inline-flex; align-items: center; gap: 10px; border: 1px solid #C2D1B9; cursor: pointer;
+}
+.btn-light:hover { background-color: #CBD8C4; }
+
+.btn-outline {
+    background-color: transparent; color: var(--text-main); text-decoration: none;
+    padding: 12px 20px; border-radius: 6px; font-size: 14px; font-weight: 600;
+    display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+    border: 1px solid var(--border-color); cursor: pointer; transition: background 0.2s;
+}
+.btn-outline:hover { background-color: rgba(0,0,0,0.03); }
+
+/* Адаптивность */
+@media (max-width: 1024px) {
+    .idea-layout { grid-template-columns: 1fr; }
+    .idea-sidebar { order: -1; } /* Сайдбар наверх на планшете */
+    .attachments-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 768px) {
+    .idea-header { flex-direction: column; gap: 15px; }
+    .idea-photo { height: 250px; }
+    .sticker-board { grid-template-columns: 1fr; }
+}
+
+.card-link {
+    text-decoration: none;
+    color: inherit;
+    display: block;
+}
