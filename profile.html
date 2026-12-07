@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мой дом — Idea Attic</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ШАПКА -->
+    <header class="main-header">
+        <div class="logo">
+            <a href="index.html" style="display:flex; align-items:center; gap:10px; text-decoration:none; color:inherit;">
+                <img src="icon/key-round.svg" alt="Ключ Idea Attic" class="logo-icon">
+                <div>
+                    <div class="logo-title">Idea Attic</div>
+                    <div class="logo-subtitle typewriter">бабушкин чердак</div>
+                </div>
+            </a>
+        </div>
+        <nav class="main-nav">
+            <a href="index.html">Чердак</a>
+            <a href="pack.html">Упаковать</a>
+            <a href="profile.html" class="active">Мой дом</a>
+        </nav>
+        <div class="user-profile">
+            <span>Привет, Анна</span>
+            <div class="avatar">
+                <img src="icon/Аватар.svg" alt="Аватар" style="width: 100%; height: 100%; border-radius: 50%; object-fit: cover;">
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- Заголовок и кнопка -->
+        <div class="profile-top-header">
+            <div>
+                <div class="hero-tag typewriter" style="color: var(--accent-warm);">МЕСТО, ГДЕ ИДЕИ ПРИЖИВАЮТСЯ</div>
+                <h1 class="main-title" style="font-size: 56px;">Мой дом</h1>
+            </div>
+            <a href="pack.html" class="btn-primary">📦 Упаковать новую идею</a>
+        </div>
+
+        <!-- Блок профиля -->
+        <div class="profile-card">
+            <div class="profile-photo-wrapper">
+                <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" alt="Анна" class="profile-photo">
+                <div class="profile-photo-caption handwritten">Это я, Анна :)</div>
+            </div>
+            
+            <div class="profile-info">
+                <div class="profile-name-row">
+                    <h2 class="main-title">Анна Синицына</h2>
+                    <span class="typewriter" style="font-size: 12px; color: #8c7666;">Тверь</span>
+                    <span class="edit-icon">✎</span>
+                </div>
+                <p class="profile-desc">Дизайнер по будням, собирательница «а что, если» по вечерам. Придумываю маленькие вещи, которые делают соседей ближе. Не всё успеваю — поэтому я здесь.</p>
+                <div class="profile-meta typewriter">
+                    <span>На чердаке с сентября 2026</span>
+                    <a href="#" class="handwritten" style="font-size: 20px;">Забирайся чай и начинаю заново</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Блок статистики -->
+        <div class="stats-grid">
+            <div class="stat-card">
+                <div class="stat-icon">📦</div>
+                <div class="stat-title">Упаковано<br>идей: 5</div>
+                <div class="stat-desc">Пять историй ждут продолжения</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon">🏠</div>
+                <div class="stat-title">Забрано<br>домой: 2</div>
+                <div class="stat-desc">Две находки уже обживаются</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon">✨</div>
+                <div class="stat-title">Получено<br>пылинок: 340</div>
+                <div class="stat-desc">Столько раз ваши идеи заметили</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon">🔥</div>
+                <div class="stat-title">Получено<br>искр: 196</div>
+                <div class="stat-desc">Голоса за идеи, попавшие в топ</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon">📎</div>
+                <div class="stat-title">Прикреплено<br>скрепками: 3</div>
+                <div class="stat-desc">Коробки, сохранённые на доске</div>
+            </div>
+        </div>
+
+        <!-- Вкладки -->
+        <div class="tabs">
+            <a href="#" class="tab active">Мои коробки <span class="tab-count">5</span></a>
+            <a href="#" class="tab">Мои находки <span class="tab-count">2</span></a>
+            <a href="#" class="tab">Прикрепленные <span class="tab-count">3</span></a>
+        </div>
+
+        <div class="section-subtitle">
+            <span>Коробки, которые я оставила для чего-то нового начала.</span>
+            <span class="typewriter" style="font-size: 12px; color: #8c7666;">Сначала свежие ↓</span>
+        </div>
+
+        <!-- Сетка карточек -->
+        <div class="cards-grid">
+            <!-- Карточка 1 -->
+            <div class="box-card">
+                <div class="box-header">
+                    <span class="category typewriter">СТРАТЕГИИ</span>
+                    <div class="badges"><span class="badge top-badge">В ТОПЕ</span><span class="tape-icon"></span></div>
+                </div>
+                <div class="box-title-wrapper">
+                    <h3 class="handwritten">Библиотека вещей</h3>
+                    <div class="date typewriter">упаковано 24.10.2026</div>
+                </div>
+                <p class="box-desc">Дрель на один вечер, проектор на выходные. Зачем покупать, если можно одолжить у соседей?</p>
+                <div class="box-metrics"><span>🕯️ 124</span><span>🖐️ 56</span><span>🔥 87</span></div>
+            </div>
+
+            <!-- Карточка 2 -->
+            <div class="box-card">
+                <div class="box-header">
+                    <span class="category typewriter">КОД</span>
+                    <div class="badges"><span class="tape-icon"></span></div>
+                </div>
+                <div class="box-title-wrapper">
+                    <h3 class="handwritten">Письма в будущее</h3>
+                    <div class="date typewriter">упаковано 19.10.2026</div>
+                </div>
+                <p class="box-desc">Маленький сервис, который бережно доставит ваше сегодняшнее письмо вам через пять лет.</p>
+                <div class="box-metrics"><span>🕯️ 67</span><span>🖐️ 32</span><span>🔥 46</span></div>
+            </div>
+
+            <!-- Карточка 3 -->
+            <div class="box-card">
+                <div class="box-header">
+                    <span class="category typewriter">ИСКУССТВО</span>
+                    <div class="badges"><span class="tape-icon"></span></div>
+                </div>
+                <div class="box-title-wrapper">
+                    <h3 class="handwritten">Музей тихих жуков</h3>
+                    <div class="date typewriter">упаковано 17.10.2026</div>
+                </div>
+                <p class="box-desc">Архив звуков, которые мы перестали замечать: чайник у бабушки, скрип калитки, первый снег.</p>
+                <div class="box-metrics"><span>🕯️ 68</span><span>🖐️ 32</span><span>🔥 39</span></div>
+            </div>
+
+            <!-- Карточка 4 -->
+            <div class="box-card">
+                <div class="box-header">
+                    <span class="category typewriter">СТАРТАПЫ</span>
+                    <div class="badges"><span class="tape-icon"></span></div>
+                </div>
+                <div class="box-title-wrapper">
+                    <h3 class="handwritten">Город на ощупь</h3>
+                    <div class="date typewriter">упаковано 14.10.2026</div>
+                </div>
+                <p class="box-desc">Прогулки без экрана: бумажные маршруты по дворам, запахам пекарен и чужим воспоминаниям.</p>
+                <div class="box-metrics"><span>🕯️ 43</span><span>🖐️ 19</span><span>🔥 24</span></div>
+            </div>
+
+            <!-- Карточка 5 -->
+            <div class="box-card">
+                <div class="box-header">
+                    <span class="category typewriter">СТАРТАПЫ</span>
+                    <div class="badges"><span class="tape-icon"></span></div>
+                </div>
+                <div class="box-title-wrapper">
+                    <h3 class="handwritten">Карта добрых соседей</h3>
+                    <div class="date typewriter">упаковано 05.10.2026</div>
+                </div>
+                <p class="box-desc">Кто польёт цветы, одолжит стремянку или встретит курьера? Карта маленькой взаимопомощи в большом доме.</p>
+                <div class="box-metrics"><span>🕯️ 38</span><span>🖐️ 16</span><span>🔥 0</span></div>
+            </div>
+
+            <!-- Пустая карточка-призыв -->
+            <div class="empty-card">
+                <div class="empty-icon">📦</div>
+                <h3 class="handwritten">Для ещё одной точно найдётся место</h3>
+                <p class="typewriter" style="font-size: 11px; color: #8c7666; margin: 10px 0;">В ящике стола завалялся набросок?<br>Пусть его кто-нибудь найдёт.</p>
+                <a href="pack.html" class="empty-link typewriter">+ Упаковать идею</a>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- ПОДВАЛ -->
+    <footer class="main-footer">
+        <p class="typewriter">📦 Хорошие идеи не пропадают. Они ждут своих людей.</p>
+        <div class="footer-links">
+            <a href="#">Свежие коробки ↗</a>
+            <a href="#">О чердаке</a>
+            <span>© 2026</span>
+        </div>
+    </footer>
+
+</body>
+</html>

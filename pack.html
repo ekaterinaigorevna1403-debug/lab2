@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Упаковать идею — Idea Attic</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ШАПКА (такая же, как на главной) -->
+    <header class="main-header">
+        <div class="logo">
+            <a href="index.html" style="display:flex; align-items:center; gap:10px; text-decoration:none; color:inherit;">
+                <img src="icon/key-round.svg" alt="Ключ Idea Attic" class="logo-icon">
+                <div>
+                    <div class="logo-title">Idea Attic</div>
+                    <div class="logo-subtitle typewriter">бабушкин чердак</div>
+                </div>
+            </a>
+        </div>
+        <nav class="main-nav">
+            <a href="index.html">Чердак</a>
+            <a href="pack.html" class="active">Упаковать</a>
+            <a href="profile.html">Мой дом</a>
+        </nav>
+        <div class="user-profile">
+            <span>Привет, Анна</span>
+            <div class="avatar">
+                <img src="icon/Аватар.svg" alt="Аватар" style="width: 100%; height: 100%; border-radius: 50%; object-fit: cover;">
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- Заголовок страницы -->
+        <div class="page-header">
+            <div class="hero-tag typewriter" style="color: var(--accent-warm);">ДАДИМ ИДЕЕ ВТОРОЙ ШАНС</div>
+            <div class="title-row">
+                <h1 class="main-title" style="font-size: 48px;">Упаковать в коробку</h1>
+                <span class="typewriter" style="font-size: 13px; color: #6B8E23;">✓ Черновик сохранён</span>
+            </div>
+            <p class="hero-text" style="margin-bottom: 0;">Не прощайтесь с идеей. Просто оставьте её тому, у кого сейчас есть силы.</p>
+        </div>
+
+        <!-- Две колонки -->
+        <div class="pack-layout">
+            
+            <!-- ЛЕВАЯ КОЛОНКА: Форма -->
+            <div class="form-container">
+                <!-- Шаги -->
+                <div class="steps typewriter">
+                    <span class="active">01 Подписать</span>
+                    <span>02 Рассказать</span>
+                    <span>03 Сложить вещи</span>
+                </div>
+
+                <form action="#" method="POST">
+                    <!-- Название идеи -->
+                    <div class="form-group">
+                        <label>Название идеи *</label>
+                        <input type="text" value="Ремонтное кафе" class="typewriter">
+                        <div class="hint">Коротко и по делу. Так будет написано на коробке. <span class="count">15 / 80</span></div>
+                    </div>
+
+                    <!-- Категория и Дата -->
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Категория *</label>
+                            <select>
+                                <option>Стартапы</option>
+                                <option>Сценарии</option>
+                                <option>Игры</option>
+                                <option>Код</option>
+                                <option>Искусство</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>Дата упаковки</label>
+                            <input type="date" value="2026-10-30" class="typewriter">
+                        </div>
+                    </div>
+
+                    <!-- Почему идея на чердаке -->
+                    <div class="form-group">
+                        <label>Почему идея отправляется на чердак? *</label>
+                        <div class="radio-group">
+                            <label class="radio-label active">
+                                <input type="radio" name="reason" checked> Не хватило времени
+                            </label>
+                            <label class="radio-label">
+                                <input type="radio" name="reason"> Выгорел
+                            </label>
+                            <label class="radio-label">
+                                <input type="radio" name="reason"> Забыл
+                            </label>
+                            <label class="radio-label">
+                                <input type="radio" name="reason"> Отложил
+                            </label>
+                            <label class="radio-label">
+                                <input type="radio" name="reason"> Другое
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Краткое описание -->
+                    <div class="form-group">
+                        <label>Краткое описание *</label>
+                        <textarea rows="3" class="typewriter">Место, где соседи чинят сломанные вещи за чашкой чая. Мастера делятся опытом, а старые тостеры получают вторую жизнь.</textarea>
+                        <div class="hint">Эта записка появится на карточке. <span class="count">126 / 200</span></div>
+                    </div>
+
+                    <!-- Полное описание -->
+                    <div class="form-group">
+                        <label>Полное описание *</label>
+                        <textarea rows="8">Раз в месяц местная кофейня превращается в ремонтную мастерскую. Кто-то приносит лампу, кто-то — знания об электрике, а кто-то просто заваривает чай.
+
+Я нашла трёх мастеров и договорилась о помещении. Осталось собрать расписание, простую форму записи и провести первую встречу. Хочу начать с мелкой техники и одежды — без сложного оборудования.
+
+В коробке оставляю план первого вечера и список инструментов. Буду рада, если кто-нибудь устроит такое у себя в районе.</textarea>
+                        <div class="hint">Что уже сделано, кому это нужно и с чего можно начать?</div>
+                    </div>
+
+                    <!-- Загрузка файлов -->
+                    <div class="form-group">
+                        <label>Положите вещи в коробку</label>
+                        <div class="upload-zone">
+                            <div class="upload-icon">⬆️</div>
+                            <div class="upload-text">Перетащите файлы или выберите с компьютера</div>
+                            <div class="upload-hint typewriter">PDF, ZIP, изображения • до 20 МБ каждый</div>
+                        </div>
+                        
+                        <!-- Прикрепленный файл -->
+                        <div class="file-item typewriter">
+                            <span>📄 План первого вечера.pdf</span>
+                            <div>
+                                <span class="file-size">1,2 МБ • загружен</span>
+                                <span class="file-remove">✕</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Согласие и кнопка -->
+                    <div class="checkbox-group">
+                        <input type="checkbox" id="agree" checked>
+                        <label for="agree">Я готова поделиться идеей и материалами, чтобы другие могли их развивать. Авторство останется за мной.</label>
+                    </div>
+
+                    <button type="submit" class="btn-submit">
+                        <img src="icon/package.svg" alt="Коробка" style="width: 18px;"> Закрыть крышку
+                    </button>
+                    
+                    <div class="submit-hint typewriter">Коробка появится на чердаке. Её всегда можно дополнить.</div>
+                </form>
+            </div>
+
+            <!-- ПРАВАЯ КОЛОНКА: Подсказки и превью -->
+            <div class="sidebar">
+                
+                <!-- Превью коробки -->
+                <div class="preview-box">
+                    <div class="preview-tag typewriter">ВАША БУДУЩАЯ КОРОБКА</div>
+                    <div class="preview-paper">
+                        <h3 class="handwritten">Ремонтное кафе</h3>
+                        <div class="date typewriter">30.10.2026 • Стартапы</div>
+                    </div>
+                    <div class="preview-note handwritten">Осторожно: внутри может оказаться что-то новое начало.</div>
+                </div>
+
+                <!-- Что стоит положить -->
+                <div class="tips-box">
+                    <h3 class="main-title" style="font-size: 24px;">Что стоит положить?</h3>
+                    <ul class="tips-list">
+                        <li><span class="typewriter" style="color: var(--accent-warm);">01</span> Немного контекста: откуда взялась идея и зачем она нужна.</li>
+                        <li><span class="typewriter" style="color: var(--accent-warm);">02</span> Всё, что уже получилось: эскизы, код, заметки и даже ошибки.</li>
+                        <li><span class="typewriter" style="color: var(--accent-warm);">03</span> Пару добрых слов человеку, который продолжит.</li>
+                    </ul>
+                </div>
+
+                <!-- Цитата -->
+                <div class="quote-box handwritten">
+                    <span style="font-size: 24px;">"</span> Идея не обязана быть идеальной. Чай, кстати, тоже можно делить.
+                </div>
+
+            </div>
+        </div>
+    </main>
+
+    <!-- ПОДВАЛ -->
+    <footer class="main-footer">
+        <p class="typewriter">📦 Хорошие идеи не пропадают. Они ждут своих людей.</p>
+        <div class="footer-links">
+            <a href="#">Свежие коробки ↗</a>
+            <a href="#">О чердаке</a>
+            <span>© 2026</span>
+        </div>
+    </footer>
+
+</body>
+</html>
