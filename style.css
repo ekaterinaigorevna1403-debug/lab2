@@ -802,3 +802,145 @@ main {
     color: inherit;
     display: block;
 }
+
+/* --- СТИЛИ ДЛЯ СТРАНИЦЫ "СВЕЖИЕ КОРОБКИ" --- */
+.feed-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-bottom: 40px;
+}
+
+.feed-filters {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid var(--border-color);
+    padding-bottom: 15px;
+    margin-bottom: 40px;
+}
+
+.feed-tabs { display: flex; gap: 30px; }
+.feed-tabs a {
+    text-decoration: none; color: #8c7666; font-size: 14px; font-weight: 600;
+    padding-bottom: 15px; border-bottom: 2px solid transparent; margin-bottom: -16px;
+}
+.feed-tabs a.active { color: var(--accent-warm); border-bottom-color: var(--accent-warm); }
+
+.feed-layout {
+    display: grid;
+    grid-template-columns: 1fr 350px;
+    gap: 50px;
+    margin-bottom: 80px;
+}
+
+/* Пост */
+.feed-post {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 60px;
+    position: relative;
+}
+
+.post-date-column {
+    width: 50px;
+    text-align: right;
+    flex-shrink: 0;
+}
+.post-day { font-size: 32px; line-height: 1; color: var(--text-main); }
+.post-month { font-size: 11px; color: #8c7666; letter-spacing: 1px; }
+
+.post-content {
+    background-color: var(--white-paper);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    padding: 30px;
+    box-shadow: 2px 4px 15px rgba(0,0,0,0.03);
+    flex-grow: 1;
+    position: relative;
+}
+/* Скотч на посте */
+.post-content::before {
+    content: ''; position: absolute; top: -10px; left: 30px;
+    width: 80px; height: 25px; background-color: rgba(200, 190, 170, 0.6); transform: rotate(-2deg);
+}
+
+.post-header { display: flex; justify-content: space-between; align-items: flex-start; }
+.post-author { display: flex; align-items: center; gap: 10px; }
+.post-avatar { width: 30px; height: 30px; border-radius: 50%; display: flex; justify-content: center; align-items: center; font-size: 12px; font-weight: bold; color: #5d4d44; }
+
+.post-text p { font-size: 15px; color: #5d4d44; line-height: 1.6; margin-bottom: 15px; }
+
+.post-image-row {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    background-color: var(--bg-color);
+    padding: 15px;
+    border-radius: 6px;
+    margin: 20px 0;
+}
+.post-thumb { width: 120px; height: 80px; object-fit: cover; border-radius: 4px; }
+.post-image-note { font-size: 22px; color: var(--text-main); line-height: 1.2; }
+
+.post-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px dashed var(--border-color);
+    padding-top: 20px;
+    margin-top: 20px;
+}
+
+.post-actions { display: flex; gap: 10px; }
+.action-pill {
+    background-color: var(--bg-color); border: 1px solid var(--border-color);
+    padding: 6px 12px; border-radius: 20px; font-size: 12px; cursor: pointer;
+    font-family: var(--font-main); color: var(--text-main); transition: background 0.2s;
+}
+.action-pill:hover { background-color: #E5D5C0; }
+
+.open-box-link { font-size: 13px; color: var(--accent-warm); text-decoration: none; }
+.open-box-link:hover { text-decoration: underline; }
+
+/* Сайдбар */
+.feed-sidebar { display: flex; flex-direction: column; gap: 30px; }
+
+.sidebar-note {
+    padding: 30px;
+    border-radius: 4px;
+    box-shadow: 2px 4px 15px rgba(0,0,0,0.05);
+    position: relative;
+}
+.note-yellow { background-color: #FDF3C7; transform: rotate(1deg); }
+.note-green { background-color: #E8EFE3; transform: rotate(-1.5deg); }
+.note-icon { font-size: 24px; margin-bottom: 10px; }
+
+.sidebar-rubrics { margin: 20px 0; }
+.rubric-list { list-style: none; display: flex; flex-direction: column; gap: 10px; font-size: 13px; }
+.rubric-list a { color: #8c7666; text-decoration: none; }
+.rubric-list a:hover { color: var(--accent-warm); }
+
+.sidebar-quote {
+    font-size: 26px;
+    color: #6d5c53;
+    text-align: center;
+    line-height: 1.3;
+    margin-top: 20px;
+    transform: rotate(2deg);
+}
+
+/* Адаптивность */
+@media (max-width: 1024px) {
+    .feed-layout { grid-template-columns: 1fr; }
+    .feed-sidebar { order: -1; }
+}
+@media (max-width: 768px) {
+    .feed-post { flex-direction: column; gap: 10px; }
+    .post-date-column { text-align: left; display: flex; align-items: baseline; gap: 10px; }
+    .post-month { margin-left: 5px; }
+    .post-footer { flex-direction: column; gap: 15px; align-items: flex-start; }
+    .post-image-row { flex-direction: column; align-items: flex-start; }
+    .feed-header { flex-direction: column; align-items: flex-start; gap: 15px; }
+    .feed-filters { flex-direction: column; align-items: flex-start; gap: 15px; }
+}
